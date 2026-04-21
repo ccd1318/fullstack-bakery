@@ -1,0 +1,138 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: linen;
+  color: saddlebrown;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: saddlebrown;
+  color: white;
+  padding: 1rem 2rem;
+  gap: 2rem;
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  white-space: nowrap;
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+main {
+  display: flex;
+  flex: 1;
+  gap: 0;
+}
+
+aside {
+  display: flex;
+  flex-direction: column;
+  background-color: sienna;
+  width: 200px;
+  flex-shrink: 0;
+  padding: 1.5rem 0;
+}
+
+aside ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0 1rem;
+}
+
+aside ul li {
+  background-color: peru;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+aside ul li:hover {
+  background-color: chocolate;
+}
+
+article {
+  flex: 1;
+  padding: 2rem 2.5rem;
+  max-width: 760px;
+}
+
+article h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: saddlebrown;
+}
+
+article p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: brown;
+}
+
+.testimonial {
+  background-color: oldlace;
+  border-left: 4px solid chocolate;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 4px;
+}
+
+.testimonial blockquote {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: saddlebrown;
+  margin-bottom: 0.5rem;
+}
+
+.testimonial figcaption {
+  font-size: 0.9rem;
+  color: sienna;
+  font-weight: bold;
+}
+
+footer {
+  background-color: saddlebrown;
+  color: white;
+  text-align: center;
+  padding: 1rem 2rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+
+  aside {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  aside ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+}
